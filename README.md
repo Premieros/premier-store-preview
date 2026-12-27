@@ -10,3 +10,5 @@ The demo can run from any static file server, including GitHub Pages as a non-co
 - Use the merchant dashboard to add/edit products, local images and categories, configure theme and shop name, and create demo coupons and shipping settings.
 - Simulate a delivery or pickup order, view order details, change status, cancel to restore available stock, and export mock product/order CSVs.
 - Existing local preview data is migrated in place. Storage is still browser-local and unsuitable for production, private data, or sharing across devices. A reset restores the demo catalog.
+
+Versioned v2 entry assets are used to avoid stale browser caches; prior filenames remain temporarily compatible with older cached HTML.
