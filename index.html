@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="معاينة تفاعلية تجريبية لمنصة Premier Store، بدون معاملات حقيقية.">
+<meta name="theme-color" content="#f7f5f0"><title>Premier Store | معاينة المتجر</title>
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<div class="demo-band"><span>معاينة تفاعلية · بيانات تجريبية فقط</span><span>لا توجد معاملات أو مدفوعات حقيقية</span></div>
+<header><div class="topbar"><a class="brand" href="#shop" aria-label="Premier Store"><span class="monogram">P</span><span>Premier <b>Store</b><small id="store-name">دار للتسوق</small></span></a><nav aria-label="التنقل"><a href="#shop" data-nav="shop">المتجر</a><a href="#admin" data-nav="admin">لوحة التاجر</a></nav><button id="cart-button" class="outline">السلة <span id="cart-count" class="count">0</span></button></div></header>
+<main id="app" tabindex="-1"></main>
+<footer><span>Premier Store · عرض تجريبي</span><span>يحفظ التغييرات محليًا في هذا المتصفح فقط.</span></footer>
+<dialog id="drawer" aria-labelledby="drawer-title"><div class="drawer-head"><h2 id="drawer-title">سلة التسوق</h2><button type="button" class="icon close" aria-label="إغلاق">×</button></div><div id="drawer-content"></div></dialog>
+<dialog id="product-dialog" aria-labelledby="product-title"><div class="drawer-head"><h2 id="product-title">منتج جديد</h2><button type="button" class="icon close" aria-label="إغلاق">×</button></div><form id="product-form"><label>اسم المنتج<input id="product-name" required maxlength="80"></label><div class="fields"><label>السعر (ج.م)<input id="product-price" type="number" min="1" max="100000" required step="1"></label><label>المخزون<input id="product-stock" type="number" min="0" max="9999" required step="1"></label></div><label>القسم<select id="product-category"><option>المنزل</option><option>العطور</option><option>الإكسسوارات</option><option>العناية</option></select></label><button class="primary" type="submit">حفظ المنتج</button></form></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>
