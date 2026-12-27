@@ -12,6 +12,17 @@
 <main id="app" tabindex="-1"></main>
 <footer><span>Premier Store · عرض تجريبي</span><span>يحفظ التغييرات محليًا في هذا المتصفح فقط.</span></footer>
 <dialog id="drawer" aria-labelledby="drawer-title"><div class="drawer-head"><h2 id="drawer-title">سلة التسوق</h2><button type="button" class="icon close" aria-label="إغلاق">×</button></div><div id="drawer-content"></div></dialog>
-<dialog id="product-dialog" aria-labelledby="product-title"><div class="drawer-head"><h2 id="product-title">منتج جديد</h2><button type="button" class="icon close" aria-label="إغلاق">×</button></div><form id="product-form"><label>اسم المنتج<input id="product-name" required maxlength="80"></label><div class="fields"><label>السعر (ج.م)<input id="product-price" type="number" min="1" max="100000" required step="1"></label><label>المخزون<input id="product-stock" type="number" min="0" max="9999" required step="1"></label></div><label>القسم<select id="product-category"><option>المنزل</option><option>العطور</option><option>الإكسسوارات</option><option>العناية</option></select></label><button class="primary" type="submit">حفظ المنتج</button></form></dialog>
+<dialog id="product-dialog" aria-labelledby="product-title"><div class="drawer-head"><h2 id="product-title">منتج جديد</h2><button type="button" class="icon close" aria-label="إغلاق">×</button></div>
+<form id="product-form">
+<label>اسم المنتج<input id="product-name" required maxlength="80"></label>
+<label>كود المنتج SKU<input id="product-sku" maxlength="32" required dir="ltr"></label>
+<div class="fields"><label>السعر (ج.م)<input id="product-price" type="number" min="0.01" max="100000" required step="0.01"></label><label>المخزون<input id="product-stock" type="number" min="0" max="9999" required step="1"></label></div>
+<label>القسم<select id="product-category" required></select></label>
+<label>وصف المنتج<textarea id="product-description" maxlength="600" rows="3" placeholder="تفاصيل المنتج التجريبي"></textarea></label>
+<label>صورة محلية (JPEG / PNG / WebP، حتى 400 KB)<input id="product-image-file" type="file" accept="image/jpeg,image/png,image/webp"></label>
+<div class="image-edit"><div id="product-image-preview" class="image-preview"></div><button class="outline" id="remove-image" type="button">إزالة الصورة</button></div>
+<p class="notice">لا تضف بيانات شخصية أو صورًا خاصة. تُحفظ الصورة في هذا المتصفح فقط.</p>
+<button class="primary" type="submit">حفظ المنتج</button></form></dialog>
+<dialog id="info-dialog" aria-labelledby="info-title"><div class="drawer-head"><h2 id="info-title"></h2><button type="button" class="icon close" aria-label="إغلاق">×</button></div><div id="info-content"></div></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 </body></html>
